@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.postlookup/mcp",
+  "title": "Post Lookup MCP",
+  "description": "Read-only public social media lookup across 11 platforms (41 tools) via Streamable HTTP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://postlookup.com/mcp/",
+  "icons": [
+    {
+      "src": "https://postlookup.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/postlookup/mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://postlookup.com/mcp"
+    }
+  ]
+}
